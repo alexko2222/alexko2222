@@ -14,3 +14,11 @@ Mistake Trainer — for practice: schedules a set number (0–10) of weaker move
 Manual color selection — toggle White/Black so the helper only moves your pieces.
 Move evaluation — displays the engine's evaluation (e.g. +1.2) next to the suggested move.
 Compact UI — a small ♔ button in the corner opens a draggable, centered panel; ✕ minimizes it back. Click vs. drag are distinguished so dragging never opens it.
+- HOW TO DOWLOAD -
+Install the zip file.
+Extract it.
+Then go to extensions in Google.
+Enable the developer menu.
+Load the unzipped files.
+Double-click on the extracted item, then select "Choose folder."
+Go to chess.com, press F5, and you're all set.
